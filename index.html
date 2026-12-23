@@ -532,8 +532,8 @@
     /* ===== CAROUSEL (second slide) =====
        SHOW_CAROUSEL: false = hidden, true = visible
        PHOTOS: add links like ["photo1.jpg","photo2.jpg"] */
-    const SHOW_CAROUSEL = false;
-    const PHOTOS = [];
+    const SHOW_CAROUSEL = true;
+    const PHOTOS = ["image1.webp","image2.webp"];
     PHOTOS.forEach((src, i) => { const m = new Image(); m.src = src; m.alt = W.bride + " and " + W.groom + ", photo " + (i + 1); $("#slides").append(m) });
     $("#car").hidden = !(SHOW_CAROUSEL && PHOTOS.length);
     $("#prev").hidden = $("#next").hidden = PHOTOS.length < 2;
